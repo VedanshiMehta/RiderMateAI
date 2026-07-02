@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "829044638051",
+    "project_id": "ridermateai",
+    "storage_bucket": "ridermateai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:829044638051:android:50f669b67f1257bef8d356",
+        "android_client_info": {
+          "package_name": "com.vimmyp1707.ridermateai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDsI_D_x-CwkvTXz901ZgIvl5uvJPeZrGM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
